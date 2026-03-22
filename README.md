@@ -1,36 +1,70 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+🚀 AI Interview Coach
 
-## Getting Started
+An interactive AI-powered interview simulation platform that helps users prepare for technical and behavioral interviews through real-time conversation, evaluation, and feedback.
 
-First, run the development server:
+🧠 What I Built
 
-```bash
+I built a mode-based AI interviewer system that simulates real interview scenarios across:
+
+👨‍💻 DSA Interviews
+🤖 Machine Learning Interviews
+💬 Behavioral Interviews
+
+The system adapts dynamically to user responses and provides:
+
+Context-aware follow-up questions
+Real-time evaluation (score + improvement)
+Strategy-level feedback (how to think better)
+Hints and guided learning
+🎯 Why I Built This
+
+Most interview prep tools are either:
+
+Static (just questions)
+Or generic chatbots
+
+I wanted to build something that:
+
+Feels like a real interviewer
+Maintains conversation flow
+Gives actionable feedback, not just answers
+⚙️ Tech Stack
+Frontend: Next.js (App Router), Tailwind CSS
+Backend: API routes (Next.js)
+AI: Groq (LLaMA 3.1)
+Deployment: Vercel
+✨ Key Features
+🔄 Continuous interview flow (no dead ends)
+🎯 Mode-based interviewer personality
+📊 Feedback system (Score + Improvement + Strategy)
+💡 Hint system
+⚡ Fast responses (optimized context window)
+🎨 Premium UI (glassmorphism + animations)
+⌨️ Multi-line input + Enter to send
+🔽 Auto-scroll chat experience
+🧠 Interesting Engineering Decisions
+Built a hybrid system:
+Prompt engineering + backend logic
+Ensures stable conversation flow (no AI confusion)
+Implemented manual intent handling:
+"next", "continue" → forced new question
+"solution" → explanation mode
+Prevents LLM unpredictability
+Added fallback evaluation system:
+Ensures feedback is always generated
+🚀 Live Demo
+
+👉 [Add your Vercel link here]
+
+📦 Run Locally
+git clone <repo-link>
+cd project
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+🎥 Demo Video
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+👉 [Add Loom link here]
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+🙌 Final Thoughts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+This project focuses not just on AI integration, but on product thinking + user experience, making it feel like a real-world tool rather than a simple chatbot.
