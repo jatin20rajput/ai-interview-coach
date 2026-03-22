@@ -82,7 +82,7 @@ I wanted to build something that:
 
 ## 📦 Run Locally
 
-git clone https://github.com/your-username/ai-interview-coach.git\
+git clone https://github.com/jatin20rajput/ai-interview-coach.git
 cd ai-interview-coach\
 npm install\
 npm run dev
