@@ -76,7 +76,7 @@ I wanted to build something that:
 
 ## 🚀 Live Demo
 
-👉 https://your-vercel-link.vercel.app
+👉 https://ai-interview-coach-kohl-one.vercel.app/
 
 ------------------------------------------------------------------------
 
@@ -91,7 +91,7 @@ npm run dev
 
 ## 🎥 Demo Video
 
-👉 Add your Loom link here
+👉 https://www.loom.com/share/ebb82687b01542a3a2264a1bfa349a4b
 
 ------------------------------------------------------------------------
 
